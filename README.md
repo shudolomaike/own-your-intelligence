@@ -4,6 +4,8 @@ Keep your team's approved examples on your own device, score them against a rubr
 
 Built for small Zimbabwean teams: SMEs, school and church offices, NGOs. Works offline after the first visit and is designed for phones on unreliable connections.
 
+> **Live demo:** https://shudolomaike.github.io/own-your-intelligence/ · **Download:** [v0.1.0 release](https://github.com/shudolomaike/own-your-intelligence/releases/tag/v0.1.0)
+
 > **Status: v0.1.0 MVP.** Not yet piloted with real users. Demand and personas are assumptions. See [docs/pitch.md](docs/pitch.md) and [docs/faq.md](docs/faq.md).
 
 ## The problem
